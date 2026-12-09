@@ -1,0 +1,965 @@
+{
+  "version": 2,
+  "workspace_name": "MDNote",
+  "updated_at": 1796792157,
+  "encrypted": false,
+  "vault_crypto": null,
+  "files": {
+    "其他问题/Excel函数-XLOOKUP函数的使用方法.md": {
+      "local_rel": "其他问题/Excel函数-XLOOKUP函数的使用方法.md",
+      "remote_rel": "其他问题/Excel函数-XLOOKUP函数的使用方法.md",
+      "sha256": "5a0abb75c0d0a296406a73bfbce2b9f62fb2c2506f80566cc649d6aa63aeed56",
+      "size": 3653,
+      "updated_at": 1796792151,
+      "encrypted": false,
+      "client_id": "ws_690a2d536709ee131ec4ea09b6ce687b",
+      "rev": 1
+    },
+    "其他问题/Excel函数-填充空白单元格与上行一致.md": {
+      "local_rel": "其他问题/Excel函数-填充空白单元格与上行一致.md",
+      "remote_rel": "其他问题/Excel函数-填充空白单元格与上行一致.md",
+      "sha256": "e49bdec5261b20a2e3a123776fdc63628bbb005b4a6cd2b3e2fdc62607adef8a",
+      "size": 357,
+      "updated_at": 1796792151,
+      "encrypted": false,
+      "client_id": "ws_690a2d536709ee131ec4ea09b6ce687b",
+      "rev": 1
+    },
+    "其他问题/Excel函数-将月份转换成年.md": {
+      "local_rel": "其他问题/Excel函数-将月份转换成年.md",
+      "remote_rel": "其他问题/Excel函数-将月份转换成年.md",
+      "sha256": "3177abb60709fd369c18eaa501cb1e6409c928bbf270bd554ea255227c64bd85",
+      "size": 83,
+      "updated_at": 1796792151,
+      "encrypted": false,
+      "client_id": "ws_690a2d536709ee131ec4ea09b6ce687b",
+      "rev": 1
+    },
+    "其他问题/Excel函数-自动计算到期日.md": {
+      "local_rel": "其他问题/Excel函数-自动计算到期日.md",
+      "remote_rel": "其他问题/Excel函数-自动计算到期日.md",
+      "sha256": "fdbdc2a675554f6bfcfa11ce0a1127d4348bcfd22308e3fe1d90f597db323261",
+      "size": 88,
+      "updated_at": 1796792151,
+      "encrypted": false,
+      "client_id": "ws_690a2d536709ee131ec4ea09b6ce687b",
+      "rev": 1
+    },
+    "其他问题/VirtualBox相关问题统计.md": {
+      "local_rel": "其他问题/VirtualBox相关问题统计.md",
+      "remote_rel": "其他问题/VirtualBox相关问题统计.md",
+      "sha256": "2b5aa6a0b1c1290923c1fab519d0f2cd6a436eda0a956493240dd11454da905c",
+      "size": 619,
+      "updated_at": 1796792152,
+      "encrypted": false,
+      "client_id": "ws_690a2d536709ee131ec4ea09b6ce687b",
+      "rev": 1
+    },
+    "其他问题/WIN10家庭版打开组策略.md": {
+      "local_rel": "其他问题/WIN10家庭版打开组策略.md",
+      "remote_rel": "其他问题/WIN10家庭版打开组策略.md",
+      "sha256": "49cc269528e8a0d4976fe61200de8c1f9fda05095423c98596bce2b15c6a9dea",
+      "size": 475,
+      "updated_at": 1796792152,
+      "encrypted": false,
+      "client_id": "ws_690a2d536709ee131ec4ea09b6ce687b",
+      "rev": 1
+    },
+    "其他问题/Windows常用CMD命令.md": {
+      "local_rel": "其他问题/Windows常用CMD命令.md",
+      "remote_rel": "其他问题/Windows常用CMD命令.md",
+      "sha256": "839da325cee161baa8b726bce0b2b8ffd0fc84432d990d966a2eb20c7141f46c",
+      "size": 657,
+      "updated_at": 1796792152,
+      "encrypted": false,
+      "client_id": "ws_690a2d536709ee131ec4ea09b6ce687b",
+      "rev": 1
+    },
+    "其他问题/如何简单的去掉硬盘写保护.md": {
+      "local_rel": "其他问题/如何简单的去掉硬盘写保护.md",
+      "remote_rel": "其他问题/如何简单的去掉硬盘写保护.md",
+      "sha256": "b1c52cfb04f8af4e7858f4c5f02a6faa02f5b79538df38dade657cbd801a5663",
+      "size": 514,
+      "updated_at": 1796792152,
+      "encrypted": false,
+      "client_id": "ws_690a2d536709ee131ec4ea09b6ce687b",
+      "rev": 1
+    },
+    "其他问题/服务项里得可执行文件的路径怎么改.md": {
+      "local_rel": "其他问题/服务项里得可执行文件的路径怎么改.md",
+      "remote_rel": "其他问题/服务项里得可执行文件的路径怎么改.md",
+      "sha256": "0e84a9930550dc40750758a7737ac4f1b5374e6e21344de052d77f81ad71c473",
+      "size": 183,
+      "updated_at": 1796792152,
+      "encrypted": false,
+      "client_id": "ws_690a2d536709ee131ec4ea09b6ce687b",
+      "rev": 1
+    },
+    "其他问题/远程桌面会话时间限制设置.md": {
+      "local_rel": "其他问题/远程桌面会话时间限制设置.md",
+      "remote_rel": "其他问题/远程桌面会话时间限制设置.md",
+      "sha256": "c1899086e0b95a1f5948c9757dc361fc6159291a05e8ed06504b45dfc55aa3df",
+      "size": 3693,
+      "updated_at": 1796792152,
+      "encrypted": false,
+      "client_id": "ws_690a2d536709ee131ec4ea09b6ce687b",
+      "rev": 1
+    },
+    "其他问题/针式单据打印纸的尺寸.md": {
+      "local_rel": "其他问题/针式单据打印纸的尺寸.md",
+      "remote_rel": "其他问题/针式单据打印纸的尺寸.md",
+      "sha256": "9987978dedcd5e683bda029705f26c338aa3fb7d12e549b40834a566d4aa6d08",
+      "size": 278,
+      "updated_at": 1796792152,
+      "encrypted": false,
+      "client_id": "ws_690a2d536709ee131ec4ea09b6ce687b",
+      "rev": 1
+    },
+    "数据库问题/SQL DBCC CHECKDB 数据库或表修复.md": {
+      "local_rel": "数据库问题/SQL DBCC CHECKDB 数据库或表修复.md",
+      "remote_rel": "数据库问题/SQL DBCC CHECKDB 数据库或表修复.md",
+      "sha256": "1bf4ce98ac0e984ce8dde03daf88716d014ebdddde79b52cde04069a9231beec",
+      "size": 1587,
+      "updated_at": 1796792152,
+      "encrypted": false,
+      "client_id": "ws_690a2d536709ee131ec4ea09b6ce687b",
+      "rev": 1
+    },
+    "数据库问题/SQL Server设置了自动增长，而可用空间仍然为0.md": {
+      "local_rel": "数据库问题/SQL Server设置了自动增长，而可用空间仍然为0.md",
+      "remote_rel": "数据库问题/SQL Server设置了自动增长，而可用空间仍然为0.md",
+      "sha256": "97b74087f00ef780b91b79b3dd88c9772dc5fe902aec80bac3670fcacb789ff2",
+      "size": 472,
+      "updated_at": 1796792152,
+      "encrypted": false,
+      "client_id": "ws_690a2d536709ee131ec4ea09b6ce687b",
+      "rev": 1
+    },
+    "数据库问题/SQL2000如何在Win10下安装.md": {
+      "local_rel": "数据库问题/SQL2000如何在Win10下安装.md",
+      "remote_rel": "数据库问题/SQL2000如何在Win10下安装.md",
+      "sha256": "7c185e39a9ef243a79c954f59ca90f1443d4fc9ac3f6118cbc73af8fe9c93906",
+      "size": 1020,
+      "updated_at": 1796792152,
+      "encrypted": false,
+      "client_id": "ws_690a2d536709ee131ec4ea09b6ce687b",
+      "rev": 1
+    },
+    "数据库问题/SQL2012激活码.md": {
+      "local_rel": "数据库问题/SQL2012激活码.md",
+      "remote_rel": "数据库问题/SQL2012激活码.md",
+      "sha256": "2ce76e2504a8d4d4afbc3b155d9240b4031bfa59477d588e9a6093d08097f601",
+      "size": 140,
+      "updated_at": 1796792152,
+      "encrypted": false,
+      "client_id": "ws_690a2d536709ee131ec4ea09b6ce687b",
+      "rev": 1
+    },
+    "数据库问题/SQL常用语法.md": {
+      "local_rel": "数据库问题/SQL常用语法.md",
+      "remote_rel": "数据库问题/SQL常用语法.md",
+      "sha256": "499be38e9b3332306b07027935b86b1744f95de00f3f2f2a6f95f3c250a8da72",
+      "size": 3605,
+      "updated_at": 1796792152,
+      "encrypted": false,
+      "client_id": "ws_690a2d536709ee131ec4ea09b6ce687b",
+      "rev": 1
+    },
+    "数据库问题/SQL数据库中修改科目编码级次.md": {
+      "local_rel": "数据库问题/SQL数据库中修改科目编码级次.md",
+      "remote_rel": "数据库问题/SQL数据库中修改科目编码级次.md",
+      "sha256": "0d6c554e82252ba0956280c21091c718de0e3a4fe2afa3493bcdc4e68da6c0e4",
+      "size": 171,
+      "updated_at": 1796792152,
+      "encrypted": false,
+      "client_id": "ws_690a2d536709ee131ec4ea09b6ce687b",
+      "rev": 1
+    },
+    "数据库问题/SQL数据库日志文件损坏详细的恢复方法.md": {
+      "local_rel": "数据库问题/SQL数据库日志文件损坏详细的恢复方法.md",
+      "remote_rel": "数据库问题/SQL数据库日志文件损坏详细的恢复方法.md",
+      "sha256": "eb01dcea56fbf21a3f27be51b2e481ffcbcf64154c21da001a5bad49453f7300",
+      "size": 1329,
+      "updated_at": 1796792152,
+      "encrypted": false,
+      "client_id": "ws_690a2d536709ee131ec4ea09b6ce687b",
+      "rev": 1
+    },
+    "数据库问题/SQL数据库的TCP_IP协议如何通过注册表启动.md": {
+      "local_rel": "数据库问题/SQL数据库的TCP_IP协议如何通过注册表启动.md",
+      "remote_rel": "数据库问题/SQL数据库的TCP_IP协议如何通过注册表启动.md",
+      "sha256": "aa770436e69e5a0d415b912eeed57ce0532daafb13e4fd30d9d33b3e44b302d0",
+      "size": 164,
+      "updated_at": 1796792152,
+      "encrypted": false,
+      "client_id": "ws_690a2d536709ee131ec4ea09b6ce687b",
+      "rev": 1
+    },
+    "数据库问题/SQL脚本查询数据库版本号的方法.md": {
+      "local_rel": "数据库问题/SQL脚本查询数据库版本号的方法.md",
+      "remote_rel": "数据库问题/SQL脚本查询数据库版本号的方法.md",
+      "sha256": "1995b62b4c7efc5f83210a8977fa2ca086a8b1ed67a221cfbc5453ff8c390ff9",
+      "size": 1001,
+      "updated_at": 1796792153,
+      "encrypted": false,
+      "client_id": "ws_690a2d536709ee131ec4ea09b6ce687b",
+      "rev": 1
+    },
+    "数据库问题/深度压缩商贸宝SQL Server2000数据库文件方法.md": {
+      "local_rel": "数据库问题/深度压缩商贸宝SQL Server2000数据库文件方法.md",
+      "remote_rel": "数据库问题/深度压缩商贸宝SQL Server2000数据库文件方法.md",
+      "sha256": "cfa19e168ffaf53a97f92585c7ecf18c54ce22503bdaf1e7cb3836f5be14e004",
+      "size": 1583,
+      "updated_at": 1796792153,
+      "encrypted": false,
+      "client_id": "ws_690a2d536709ee131ec4ea09b6ce687b",
+      "rev": 1
+    },
+    "数据库问题/错误2812：未能找到存储过程sp_password.md": {
+      "local_rel": "数据库问题/错误2812：未能找到存储过程sp_password.md",
+      "remote_rel": "数据库问题/错误2812：未能找到存储过程sp_password.md",
+      "sha256": "b939dcc06e0ff13405c3dfb91d6a8f740568b77cf021319a06bc5719c831488e",
+      "size": 3089,
+      "updated_at": 1796792153,
+      "encrypted": false,
+      "client_id": "ws_690a2d536709ee131ec4ea09b6ce687b",
+      "rev": 1
+    },
+    "数据库问题/错误3456：未能恢复日志记录 SQL2000数据库置疑解决方法.md": {
+      "local_rel": "数据库问题/错误3456：未能恢复日志记录 SQL2000数据库置疑解决方法.md",
+      "remote_rel": "数据库问题/错误3456：未能恢复日志记录 SQL2000数据库置疑解决方法.md",
+      "sha256": "57d09fa4a2d556cb363e88b124c6e39b35c5d2343696c07632be6666be017a40",
+      "size": 737,
+      "updated_at": 1796792153,
+      "encrypted": false,
+      "client_id": "ws_690a2d536709ee131ec4ea09b6ce687b",
+      "rev": 1
+    },
+    "数据库问题/错误5173：附加数据库出错，不能使文件与不同的数据库相关.md": {
+      "local_rel": "数据库问题/错误5173：附加数据库出错，不能使文件与不同的数据库相关.md",
+      "remote_rel": "数据库问题/错误5173：附加数据库出错，不能使文件与不同的数据库相关.md",
+      "sha256": "639061d60220590374a860c2f6350667b27ed0d3a3b5e00a45c2e2f51ef79a80",
+      "size": 671,
+      "updated_at": 1796792153,
+      "encrypted": false,
+      "client_id": "ws_690a2d536709ee131ec4ea09b6ce687b",
+      "rev": 1
+    },
+    "数据库问题/错误9003：附加数据库错误9003(LSN无效)的处理方法.md": {
+      "local_rel": "数据库问题/错误9003：附加数据库错误9003(LSN无效)的处理方法.md",
+      "remote_rel": "数据库问题/错误9003：附加数据库错误9003(LSN无效)的处理方法.md",
+      "sha256": "df601fc731d3e7322e6b73f0004752b8848dc451eaf154fb8836c9949c16e560",
+      "size": 2198,
+      "updated_at": 1796792153,
+      "encrypted": false,
+      "client_id": "ws_690a2d536709ee131ec4ea09b6ce687b",
+      "rev": 1
+    },
+    "软件问题/【T+】T+浏览器崩溃解决方法.md": {
+      "local_rel": "软件问题/【T+】T+浏览器崩溃解决方法.md",
+      "remote_rel": "软件问题/【T+】T+浏览器崩溃解决方法.md",
+      "sha256": "f805ff60483839c7d3081f5454fe0cfb16e7762c8d1cfc8015b7a5ce47ff2cb2",
+      "size": 124,
+      "updated_at": 1796792153,
+      "encrypted": false,
+      "client_id": "ws_690a2d536709ee131ec4ea09b6ce687b",
+      "rev": 1
+    },
+    "软件问题/【T+】会计期间及模块启用调整.md": {
+      "local_rel": "软件问题/【T+】会计期间及模块启用调整.md",
+      "remote_rel": "软件问题/【T+】会计期间及模块启用调整.md",
+      "sha256": "ed84d0b7418d2f95615de1ba9fc5608b595021bb0fa418f245f2212691c97dcd",
+      "size": 501,
+      "updated_at": 1796792153,
+      "encrypted": false,
+      "client_id": "ws_690a2d536709ee131ec4ea09b6ce687b",
+      "rev": 1
+    },
+    "软件问题/【T+】低版本整理可用量.md": {
+      "local_rel": "软件问题/【T+】低版本整理可用量.md",
+      "remote_rel": "软件问题/【T+】低版本整理可用量.md",
+      "sha256": "bab2fe190d9fd2054acf875aa00995dc2fe7c7b231384bf86cef81f4a48d1a7e",
+      "size": 120,
+      "updated_at": 1796792153,
+      "encrypted": false,
+      "client_id": "ws_690a2d536709ee131ec4ea09b6ce687b",
+      "rev": 1
+    },
+    "软件问题/【T+】修改密码.md": {
+      "local_rel": "软件问题/【T+】修改密码.md",
+      "remote_rel": "软件问题/【T+】修改密码.md",
+      "sha256": "c11aafa524dd8134df629e84e9cf8b3b8d76b0778c396e9d022e6bcd315707cf",
+      "size": 437,
+      "updated_at": 1796792153,
+      "encrypted": false,
+      "client_id": "ws_690a2d536709ee131ec4ea09b6ce687b",
+      "rev": 1
+    },
+    "软件问题/【T+】修改联系人和电话.md": {
+      "local_rel": "软件问题/【T+】修改联系人和电话.md",
+      "remote_rel": "软件问题/【T+】修改联系人和电话.md",
+      "sha256": "c94349b418bf89cdd86e553f0fb1ca19833377b5d73bec11266f92ab2748d7a9",
+      "size": 124,
+      "updated_at": 1796792153,
+      "encrypted": false,
+      "client_id": "ws_690a2d536709ee131ec4ea09b6ce687b",
+      "rev": 1
+    },
+    "软件问题/【T+】入库退货成本取值.md": {
+      "local_rel": "软件问题/【T+】入库退货成本取值.md",
+      "remote_rel": "软件问题/【T+】入库退货成本取值.md",
+      "sha256": "cd9e88838704b2616fa44a5d663bc4d97d9a7c5228c95225cf63b9d67e7ffb2f",
+      "size": 1417,
+      "updated_at": 1796792153,
+      "encrypted": false,
+      "client_id": "ws_690a2d536709ee131ec4ea09b6ce687b",
+      "rev": 1
+    },
+    "软件问题/【T+】合理损耗和非合理损耗.md": {
+      "local_rel": "软件问题/【T+】合理损耗和非合理损耗.md",
+      "remote_rel": "软件问题/【T+】合理损耗和非合理损耗.md",
+      "sha256": "37de1ebf4bc8f7ba3915f4f69121a096d23cd32cc772f69407914e17164136c7",
+      "size": 4606,
+      "updated_at": 1796792153,
+      "encrypted": false,
+      "client_id": "ws_690a2d536709ee131ec4ea09b6ce687b",
+      "rev": 1
+    },
+    "软件问题/【T+】提示盗版处理方式.md": {
+      "local_rel": "软件问题/【T+】提示盗版处理方式.md",
+      "remote_rel": "软件问题/【T+】提示盗版处理方式.md",
+      "sha256": "55c0c9808c0342c205f6ae90a0453e212153e58b1d796a2625e1b5f02eec9d41",
+      "size": 159,
+      "updated_at": 1796792153,
+      "encrypted": false,
+      "client_id": "ws_690a2d536709ee131ec4ea09b6ce687b",
+      "rev": 1
+    },
+    "软件问题/【T+】数据库中删除出库入库单据.md": {
+      "local_rel": "软件问题/【T+】数据库中删除出库入库单据.md",
+      "remote_rel": "软件问题/【T+】数据库中删除出库入库单据.md",
+      "sha256": "2065afc9058fdb75b4fc397206b6abe1b6b16b8095c6f36db0df52b77bcd0f21",
+      "size": 666,
+      "updated_at": 1796792153,
+      "encrypted": false,
+      "client_id": "ws_690a2d536709ee131ec4ea09b6ce687b",
+      "rev": 1
+    },
+    "软件问题/【T+】整理科目对照关系表.md": {
+      "local_rel": "软件问题/【T+】整理科目对照关系表.md",
+      "remote_rel": "软件问题/【T+】整理科目对照关系表.md",
+      "sha256": "074d21dbdae793c191ccf63d7cf5ab0dc3bb091b7ba83440fb8ccfe3cbd07171",
+      "size": 3758,
+      "updated_at": 1796792153,
+      "encrypted": false,
+      "client_id": "ws_690a2d536709ee131ec4ea09b6ce687b",
+      "rev": 1
+    },
+    "软件问题/【T+】普及版中的单价小数位显示出来.md": {
+      "local_rel": "软件问题/【T+】普及版中的单价小数位显示出来.md",
+      "remote_rel": "软件问题/【T+】普及版中的单价小数位显示出来.md",
+      "sha256": "35f4c5c0e6c3234f2396554c7984554048d1ba7fdb0a5c27a269f510236c4c45",
+      "size": 334,
+      "updated_at": 1796792154,
+      "encrypted": false,
+      "client_id": "ws_690a2d536709ee131ec4ea09b6ce687b",
+      "rev": 1
+    },
+    "软件问题/【T+】标准版降级普及版.md": {
+      "local_rel": "软件问题/【T+】标准版降级普及版.md",
+      "remote_rel": "软件问题/【T+】标准版降级普及版.md",
+      "sha256": "562028096455b52c9bb103f310263b6b6698c38ff379e411a6d3c53536bdec43",
+      "size": 747,
+      "updated_at": 1796792154,
+      "encrypted": false,
+      "client_id": "ws_690a2d536709ee131ec4ea09b6ce687b",
+      "rev": 1
+    },
+    "软件问题/【T+】资产处理时机.md": {
+      "local_rel": "软件问题/【T+】资产处理时机.md",
+      "remote_rel": "软件问题/【T+】资产处理时机.md",
+      "sha256": "ff88538f3e0bcbf14c804dd3eb1dff776a03a883370ddd460ac510bf89725976",
+      "size": 505,
+      "updated_at": 1796792154,
+      "encrypted": false,
+      "client_id": "ws_690a2d536709ee131ec4ea09b6ce687b",
+      "rev": 1
+    },
+    "软件问题/【T+】跳过环境检测安装.md": {
+      "local_rel": "软件问题/【T+】跳过环境检测安装.md",
+      "remote_rel": "软件问题/【T+】跳过环境检测安装.md",
+      "sha256": "b7208ef22e648e7035f398e61b53ab0a8c65bcd16a8a0da92de3e13f7279ab94",
+      "size": 85,
+      "updated_at": 1796792154,
+      "encrypted": false,
+      "client_id": "ws_690a2d536709ee131ec4ea09b6ce687b",
+      "rev": 1
+    },
+    "软件问题/【T1】商贸宝本地找狗.md": {
+      "local_rel": "软件问题/【T1】商贸宝本地找狗.md",
+      "remote_rel": "软件问题/【T1】商贸宝本地找狗.md",
+      "sha256": "d370a7336ed45b5ae2c01e9c7b242a40b970da06fcb1cefbf670437051561db5",
+      "size": 274,
+      "updated_at": 1796792154,
+      "encrypted": false,
+      "client_id": "ws_690a2d536709ee131ec4ea09b6ce687b",
+      "rev": 1
+    },
+    "软件问题/【T1】打印公式设置.md": {
+      "local_rel": "软件问题/【T1】打印公式设置.md",
+      "remote_rel": "软件问题/【T1】打印公式设置.md",
+      "sha256": "4621d454830ef615c28f2f6e6788d3a43f14d8e6edb52d4c8ac61997e3a62a1d",
+      "size": 644,
+      "updated_at": 1796792154,
+      "encrypted": false,
+      "client_id": "ws_690a2d536709ee131ec4ea09b6ce687b",
+      "rev": 1
+    },
+    "软件问题/【T1】深度压缩商贸宝SQL Server2000数据库文件方法.md": {
+      "local_rel": "软件问题/【T1】深度压缩商贸宝SQL Server2000数据库文件方法.md",
+      "remote_rel": "软件问题/【T1】深度压缩商贸宝SQL Server2000数据库文件方法.md",
+      "sha256": "d2f9a47d817ca08b47c288ce01ca6885ebcae34179126f83c4f4c85045800c25",
+      "size": 1792,
+      "updated_at": 1796792154,
+      "encrypted": false,
+      "client_id": "ws_690a2d536709ee131ec4ea09b6ce687b",
+      "rev": 1
+    },
+    "软件问题/【T3&T6&U8】微软补丁导致填制凭证右侧滚动条消失.md": {
+      "local_rel": "软件问题/【T3&T6&U8】微软补丁导致填制凭证右侧滚动条消失.md",
+      "remote_rel": "软件问题/【T3&T6&U8】微软补丁导致填制凭证右侧滚动条消失.md",
+      "sha256": "7840d886a5e5bd5e3a64c9c47c25dd5ab3e32ef767f4ce8c5d1129ea63eb03f4",
+      "size": 266,
+      "updated_at": 1796792154,
+      "encrypted": false,
+      "client_id": "ws_690a2d536709ee131ec4ea09b6ce687b",
+      "rev": 1
+    },
+    "软件问题/【T3&T6&U8】数据库脚本调整科目方向.md": {
+      "local_rel": "软件问题/【T3&T6&U8】数据库脚本调整科目方向.md",
+      "remote_rel": "软件问题/【T3&T6&U8】数据库脚本调整科目方向.md",
+      "sha256": "c0982941b76e2fdffb3f626e18a90548c8ec86adbbe3cf07d0b4262529167d95",
+      "size": 412,
+      "updated_at": 1796792154,
+      "encrypted": false,
+      "client_id": "ws_690a2d536709ee131ec4ea09b6ce687b",
+      "rev": 1
+    },
+    "软件问题/【T3&T6】使用无线打印机打印凭证没反应.md": {
+      "local_rel": "软件问题/【T3&T6】使用无线打印机打印凭证没反应.md",
+      "remote_rel": "软件问题/【T3&T6】使用无线打印机打印凭证没反应.md",
+      "sha256": "e996056f0a84f0eccc6c17142be955c2f1d1e28bc777227db62bcc4bc8663e0c",
+      "size": 505,
+      "updated_at": 1796792154,
+      "encrypted": false,
+      "client_id": "ws_690a2d536709ee131ec4ea09b6ce687b",
+      "rev": 1
+    },
+    "软件问题/【T3&T6】修复期间错乱.md": {
+      "local_rel": "软件问题/【T3&T6】修复期间错乱.md",
+      "remote_rel": "软件问题/【T3&T6】修复期间错乱.md",
+      "sha256": "d6376def89b055e7a33e44eff3b80a4d339dbfbfca6a4381ea614a603c2a84f2",
+      "size": 332,
+      "updated_at": 1796792154,
+      "encrypted": false,
+      "client_id": "ws_690a2d536709ee131ec4ea09b6ce687b",
+      "rev": 1
+    },
+    "软件问题/【T3&T6】取消启用服宝.md": {
+      "local_rel": "软件问题/【T3&T6】取消启用服宝.md",
+      "remote_rel": "软件问题/【T3&T6】取消启用服宝.md",
+      "sha256": "f5cce89d22c74025b8d3681e33616f8978c1f7ce84bd4d2bc745817cb6419537",
+      "size": 116,
+      "updated_at": 1796792154,
+      "encrypted": false,
+      "client_id": "ws_690a2d536709ee131ec4ea09b6ce687b",
+      "rev": 1
+    },
+    "软件问题/【T3&T6】固定资产变动总结.md": {
+      "local_rel": "软件问题/【T3&T6】固定资产变动总结.md",
+      "remote_rel": "软件问题/【T3&T6】固定资产变动总结.md",
+      "sha256": "54310a1bf0e2d316eca1c8cddbce88d0e3ceb1e6464ee0acdd41d95f80c72e18",
+      "size": 828,
+      "updated_at": 1796792154,
+      "encrypted": false,
+      "client_id": "ws_690a2d536709ee131ec4ea09b6ce687b",
+      "rev": 1
+    },
+    "软件问题/【T3&T6】复制凭证打印参数.md": {
+      "local_rel": "软件问题/【T3&T6】复制凭证打印参数.md",
+      "remote_rel": "软件问题/【T3&T6】复制凭证打印参数.md",
+      "sha256": "233bc8b565ebedc6bd9b6b05bd4e566507e1db5079cd56264080162a05c2c605",
+      "size": 844,
+      "updated_at": 1796792154,
+      "encrypted": false,
+      "client_id": "ws_690a2d536709ee131ec4ea09b6ce687b",
+      "rev": 1
+    },
+    "软件问题/【T3&T6】结转上年数据提示系统所用产品被非法删除，不能结转上年数据.md": {
+      "local_rel": "软件问题/【T3&T6】结转上年数据提示系统所用产品被非法删除，不能结转上年数据.md",
+      "remote_rel": "软件问题/【T3&T6】结转上年数据提示系统所用产品被非法删除，不能结转上年数据.md",
+      "sha256": "a647d2610e1ccd43059eff7e20fc15a378a65efd3c25ba60e2eaefce24d5b90b",
+      "size": 259,
+      "updated_at": 1796792154,
+      "encrypted": false,
+      "client_id": "ws_690a2d536709ee131ec4ea09b6ce687b",
+      "rev": 1
+    },
+    "软件问题/【T3】修改错误期间范围脚本.md": {
+      "local_rel": "软件问题/【T3】修改错误期间范围脚本.md",
+      "remote_rel": "软件问题/【T3】修改错误期间范围脚本.md",
+      "sha256": "792c820efbd0b6599d3723cc38cb08b1747693fff61f123e58083a8a25995024",
+      "size": 1566,
+      "updated_at": 1796792154,
+      "encrypted": false,
+      "client_id": "ws_690a2d536709ee131ec4ea09b6ce687b",
+      "rev": 1
+    },
+    "软件问题/【T3】填制凭证摘要的时候点击放大镜出现DLL加载错误.md": {
+      "local_rel": "软件问题/【T3】填制凭证摘要的时候点击放大镜出现DLL加载错误.md",
+      "remote_rel": "软件问题/【T3】填制凭证摘要的时候点击放大镜出现DLL加载错误.md",
+      "sha256": "7e8539481472b226beeddf3cec47222c4c9626a8c018873eb891980d0600c18f",
+      "size": 231,
+      "updated_at": 1796792155,
+      "encrypted": false,
+      "client_id": "ws_690a2d536709ee131ec4ea09b6ce687b",
+      "rev": 1
+    },
+    "软件问题/【T3】处理凭证恢复记账后再记账出错问题.md": {
+      "local_rel": "软件问题/【T3】处理凭证恢复记账后再记账出错问题.md",
+      "remote_rel": "软件问题/【T3】处理凭证恢复记账后再记账出错问题.md",
+      "sha256": "8863e4a39b049d59006514ecc433e529353bb2629945b221b80765b1e3c5492f",
+      "size": 709,
+      "updated_at": 1796792155,
+      "encrypted": false,
+      "client_id": "ws_690a2d536709ee131ec4ea09b6ce687b",
+      "rev": 1
+    },
+    "软件问题/【T3】备份时提示下标越界.md": {
+      "local_rel": "软件问题/【T3】备份时提示下标越界.md",
+      "remote_rel": "软件问题/【T3】备份时提示下标越界.md",
+      "sha256": "420c7b0b59bedbac6bf752a87652eb59a031b8047b1c9347dfe8e385c5801c3f",
+      "size": 547,
+      "updated_at": 1796792155,
+      "encrypted": false,
+      "client_id": "ws_690a2d536709ee131ec4ea09b6ce687b",
+      "rev": 1
+    },
+    "软件问题/【T3】复制业务报表格式.md": {
+      "local_rel": "软件问题/【T3】复制业务报表格式.md",
+      "remote_rel": "软件问题/【T3】复制业务报表格式.md",
+      "sha256": "3623907c0e634160c42bfe1dd9ed82c91abbe6c0ef5431ddbad7adef1419d43c",
+      "size": 264,
+      "updated_at": 1796792155,
+      "encrypted": false,
+      "client_id": "ws_690a2d536709ee131ec4ea09b6ce687b",
+      "rev": 1
+    },
+    "软件问题/【T3】安装客户端需要装数据库解决办法.md": {
+      "local_rel": "软件问题/【T3】安装客户端需要装数据库解决办法.md",
+      "remote_rel": "软件问题/【T3】安装客户端需要装数据库解决办法.md",
+      "sha256": "bd41aaf5e2175d2898cfbc9e18e23461edf2c82726d95cd75a49b11c411bffbe",
+      "size": 303,
+      "updated_at": 1796792155,
+      "encrypted": false,
+      "client_id": "ws_690a2d536709ee131ec4ea09b6ce687b",
+      "rev": 1
+    },
+    "软件问题/【T3】导UFsystem关键表.md": {
+      "local_rel": "软件问题/【T3】导UFsystem关键表.md",
+      "remote_rel": "软件问题/【T3】导UFsystem关键表.md",
+      "sha256": "4e57025c98e6a0cbb666dfd941666d0d50cd4cf3124bf2e70a5d069c53c80167",
+      "size": 1000,
+      "updated_at": 1796792155,
+      "encrypted": false,
+      "client_id": "ws_690a2d536709ee131ec4ea09b6ce687b",
+      "rev": 1
+    },
+    "软件问题/【T3】建年度账列名CurGroupCol无效.md": {
+      "local_rel": "软件问题/【T3】建年度账列名CurGroupCol无效.md",
+      "remote_rel": "软件问题/【T3】建年度账列名CurGroupCol无效.md",
+      "sha256": "b1a56d8464cf0bea48a35e6905261f009d71549f3c50219cfc1ff7f5b4cd2f06",
+      "size": 304,
+      "updated_at": 1796792155,
+      "encrypted": false,
+      "client_id": "ws_690a2d536709ee131ec4ea09b6ce687b",
+      "rev": 1
+    },
+    "软件问题/【T3】建立2019年度账时提示：“多步OLE DB操作产生错误，如果可能，请检查每个OLE DB状态值，没有工作被完成。”.md": {
+      "local_rel": "软件问题/【T3】建立2019年度账时提示：“多步OLE DB操作产生错误，如果可能，请检查每个OLE DB状态值，没有工作被完成。”.md",
+      "remote_rel": "软件问题/【T3】建立2019年度账时提示：“多步OLE DB操作产生错误，如果可能，请检查每个OLE DB状态值，没有工作被完成。”.md",
+      "sha256": "0bf7d60f7e78bbe5b050974e6e2d82746d86211db6cb17f61cb95cdc0e6fea8f",
+      "size": 707,
+      "updated_at": 1796792155,
+      "encrypted": false,
+      "client_id": "ws_690a2d536709ee131ec4ea09b6ce687b",
+      "rev": 1
+    },
+    "软件问题/【T3】异常任务清除脚本.md": {
+      "local_rel": "软件问题/【T3】异常任务清除脚本.md",
+      "remote_rel": "软件问题/【T3】异常任务清除脚本.md",
+      "sha256": "64fdb099cc4bfeaba1a33b75928f2ae74b31713e1b7409557e40a9db061e68ad",
+      "size": 503,
+      "updated_at": 1796792155,
+      "encrypted": false,
+      "client_id": "ws_690a2d536709ee131ec4ea09b6ce687b",
+      "rev": 1
+    },
+    "软件问题/【T3】打开出纳模块提示：“执行数据库过程失败”.md": {
+      "local_rel": "软件问题/【T3】打开出纳模块提示：“执行数据库过程失败”.md",
+      "remote_rel": "软件问题/【T3】打开出纳模块提示：“执行数据库过程失败”.md",
+      "sha256": "0ee868b75b8b5bbcb60dcd2ae46e5257735875153b46cdfc6f9a56e3963bcc4c",
+      "size": 463,
+      "updated_at": 1796792155,
+      "encrypted": false,
+      "client_id": "ws_690a2d536709ee131ec4ea09b6ce687b",
+      "rev": 1
+    },
+    "软件问题/【T3】打开采购管理[GL_mend]不可访问，请检查，或者稍后再试一次！.md": {
+      "local_rel": "软件问题/【T3】打开采购管理[GL_mend]不可访问，请检查，或者稍后再试一次！.md",
+      "remote_rel": "软件问题/【T3】打开采购管理[GL_mend]不可访问，请检查，或者稍后再试一次！.md",
+      "sha256": "aa252015f26311167bf26c5ff19548747f8ff5d8756902ccd526c42550ad7378",
+      "size": 467,
+      "updated_at": 1796792155,
+      "encrypted": false,
+      "client_id": "ws_690a2d536709ee131ec4ea09b6ce687b",
+      "rev": 1
+    },
+    "软件问题/【T3】数据库查询版本标志及对应版本.md": {
+      "local_rel": "软件问题/【T3】数据库查询版本标志及对应版本.md",
+      "remote_rel": "软件问题/【T3】数据库查询版本标志及对应版本.md",
+      "sha256": "600387990e6ba4f8f85d2794a4488227400b1c38c10234de27ecfa7cd5e8e639",
+      "size": 1551,
+      "updated_at": 1796792155,
+      "encrypted": false,
+      "client_id": "ws_690a2d536709ee131ec4ea09b6ce687b",
+      "rev": 1
+    },
+    "软件问题/【T3】日记账导出excel，提示导出成功，但是在相关路径下找不到生成的excel表格文件。.md": {
+      "local_rel": "软件问题/【T3】日记账导出excel，提示导出成功，但是在相关路径下找不到生成的excel表格文件。.md",
+      "remote_rel": "软件问题/【T3】日记账导出excel，提示导出成功，但是在相关路径下找不到生成的excel表格文件。.md",
+      "sha256": "0703cf4475d14da78ae88df6b6866ca28725f176423a369ab24b1141cb3603ac",
+      "size": 100,
+      "updated_at": 1796792155,
+      "encrypted": false,
+      "client_id": "ws_690a2d536709ee131ec4ea09b6ce687b",
+      "rev": 1
+    },
+    "软件问题/【T3】显示隐藏的行业性质.md": {
+      "local_rel": "软件问题/【T3】显示隐藏的行业性质.md",
+      "remote_rel": "软件问题/【T3】显示隐藏的行业性质.md",
+      "sha256": "7b23ca0b23b061eaace1a70780357278052d0d28f7fccae6aac40ab9478d6eb5",
+      "size": 581,
+      "updated_at": 1796792155,
+      "encrypted": false,
+      "client_id": "ws_690a2d536709ee131ec4ea09b6ce687b",
+      "rev": 1
+    },
+    "软件问题/【T3】查看启用模块及会计制度.md": {
+      "local_rel": "软件问题/【T3】查看启用模块及会计制度.md",
+      "remote_rel": "软件问题/【T3】查看启用模块及会计制度.md",
+      "sha256": "b31c7051b80b7766924155a21ef90dcab653b0c705e4e585ae3844d5a8e6eda1",
+      "size": 398,
+      "updated_at": 1796792155,
+      "encrypted": false,
+      "client_id": "ws_690a2d536709ee131ec4ea09b6ce687b",
+      "rev": 1
+    },
+    "软件问题/【T3】查询未录现金流量凭证语句.md": {
+      "local_rel": "软件问题/【T3】查询未录现金流量凭证语句.md",
+      "remote_rel": "软件问题/【T3】查询未录现金流量凭证语句.md",
+      "sha256": "705ae97d3fcbb8e2a4290e575b689b96877429ed5c451d33df1048d6243408c0",
+      "size": 298,
+      "updated_at": 1796792155,
+      "encrypted": false,
+      "client_id": "ws_690a2d536709ee131ec4ea09b6ce687b",
+      "rev": 1
+    },
+    "软件问题/【T3】民间非营利组织的期间损益结转问题.md": {
+      "local_rel": "软件问题/【T3】民间非营利组织的期间损益结转问题.md",
+      "remote_rel": "软件问题/【T3】民间非营利组织的期间损益结转问题.md",
+      "sha256": "cfb488567eeb933d82bbd1a67d539ba8f414a78c0a78c89ec48cd3c181763fad",
+      "size": 467,
+      "updated_at": 1796792155,
+      "encrypted": false,
+      "client_id": "ws_690a2d536709ee131ec4ea09b6ce687b",
+      "rev": 1
+    },
+    "软件问题/【T3】清空基础档案语句.md": {
+      "local_rel": "软件问题/【T3】清空基础档案语句.md",
+      "remote_rel": "软件问题/【T3】清空基础档案语句.md",
+      "sha256": "fcad687fde1f6910d6b49457efd3044601616a296be132ca70ed06ef830cfeea",
+      "size": 266,
+      "updated_at": 1796792156,
+      "encrypted": false,
+      "client_id": "ws_690a2d536709ee131ec4ea09b6ce687b",
+      "rev": 1
+    },
+    "软件问题/【T3】调整账套顺序.md": {
+      "local_rel": "软件问题/【T3】调整账套顺序.md",
+      "remote_rel": "软件问题/【T3】调整账套顺序.md",
+      "sha256": "0007830b648c39feda98ba38c3c4ddb8bc1295ced8d5f3234dc06cde22bd26e0",
+      "size": 285,
+      "updated_at": 1796792156,
+      "encrypted": false,
+      "client_id": "ws_690a2d536709ee131ec4ea09b6ce687b",
+      "rev": 1
+    },
+    "软件问题/【T3】运行慢问题.md": {
+      "local_rel": "软件问题/【T3】运行慢问题.md",
+      "remote_rel": "软件问题/【T3】运行慢问题.md",
+      "sha256": "06f222f153d0b9c87db51f48ca32075b260c6b99080d7a57e22a07ab0fe6d9d4",
+      "size": 1540,
+      "updated_at": 1796792156,
+      "encrypted": false,
+      "client_id": "ws_690a2d536709ee131ec4ea09b6ce687b",
+      "rev": 1
+    },
+    "软件问题/【T3】运行时错误7，内存溢出.md": {
+      "local_rel": "软件问题/【T3】运行时错误7，内存溢出.md",
+      "remote_rel": "软件问题/【T3】运行时错误7，内存溢出.md",
+      "sha256": "564a2ac94265f472aaa3799eb68fd41eb3fa7b7d9edb151c5b65c72b64f4d255",
+      "size": 684,
+      "updated_at": 1796792156,
+      "encrypted": false,
+      "client_id": "ws_690a2d536709ee131ec4ea09b6ce687b",
+      "rev": 1
+    },
+    "软件问题/【T6】去掉PSS提醒.md": {
+      "local_rel": "软件问题/【T6】去掉PSS提醒.md",
+      "remote_rel": "软件问题/【T6】去掉PSS提醒.md",
+      "sha256": "ae2a379aae78e00618e6cb3c50e28669f6bd7a60b06fe2695cfa40b688fe3c26",
+      "size": 356,
+      "updated_at": 1796792156,
+      "encrypted": false,
+      "client_id": "ws_690a2d536709ee131ec4ea09b6ce687b",
+      "rev": 1
+    },
+    "软件问题/【T6】打开系统管理或者企业门户，提示：传入的对象不是form.md": {
+      "local_rel": "软件问题/【T6】打开系统管理或者企业门户，提示：传入的对象不是form.md",
+      "remote_rel": "软件问题/【T6】打开系统管理或者企业门户，提示：传入的对象不是form.md",
+      "sha256": "b4568ea36f625975bf7201c9c150f840351e84cd0bb7053ed3999de57e1a7fcd",
+      "size": 607,
+      "updated_at": 1796792156,
+      "encrypted": false,
+      "client_id": "ws_690a2d536709ee131ec4ea09b6ce687b",
+      "rev": 1
+    },
+    "软件问题/【T6】此账套行业性质与会计科目分类不符.md": {
+      "local_rel": "软件问题/【T6】此账套行业性质与会计科目分类不符.md",
+      "remote_rel": "软件问题/【T6】此账套行业性质与会计科目分类不符.md",
+      "sha256": "6212007f5b848b263731a18e178354f6ed592eabeba197cb72d15db516d1c573",
+      "size": 354,
+      "updated_at": 1796792156,
+      "encrypted": false,
+      "client_id": "ws_690a2d536709ee131ec4ea09b6ce687b",
+      "rev": 1
+    },
+    "软件问题/【T6】自动备份日志提示备份失败，什么原因？.md": {
+      "local_rel": "软件问题/【T6】自动备份日志提示备份失败，什么原因？.md",
+      "remote_rel": "软件问题/【T6】自动备份日志提示备份失败，什么原因？.md",
+      "sha256": "19e616e5c3bbd5da42ac0648010888367a8dd67917b6e6ee175c0a7a2e287883",
+      "size": 1683,
+      "updated_at": 1796792156,
+      "encrypted": false,
+      "client_id": "ws_690a2d536709ee131ec4ea09b6ce687b",
+      "rev": 1
+    },
+    "软件问题/【T6】计提折旧后退出折旧清单提示互斥.md": {
+      "local_rel": "软件问题/【T6】计提折旧后退出折旧清单提示互斥.md",
+      "remote_rel": "软件问题/【T6】计提折旧后退出折旧清单提示互斥.md",
+      "sha256": "1f9ae95b96ac65f454b8fc5bda137632646d8719b873f2472f015c44d20d9ac2",
+      "size": 396,
+      "updated_at": 1796792156,
+      "encrypted": false,
+      "client_id": "ws_690a2d536709ee131ec4ea09b6ce687b",
+      "rev": 1
+    },
+    "软件问题/【U+】打印组件安装装了打印没反应.md": {
+      "local_rel": "软件问题/【U+】打印组件安装装了打印没反应.md",
+      "remote_rel": "软件问题/【U+】打印组件安装装了打印没反应.md",
+      "sha256": "a40ae3809f8300ffcf1bdf8dbc9ca16d59586afe87b06365740a7c7e815c7495",
+      "size": 186,
+      "updated_at": 1796792156,
+      "encrypted": false,
+      "client_id": "ws_690a2d536709ee131ec4ea09b6ce687b",
+      "rev": 1
+    },
+    "软件问题/【U8】U8V12.5新增部门档案，保存提示：系统忙，稍后再试.md": {
+      "local_rel": "软件问题/【U8】U8V12.5新增部门档案，保存提示：系统忙，稍后再试.md",
+      "remote_rel": "软件问题/【U8】U8V12.5新增部门档案，保存提示：系统忙，稍后再试.md",
+      "sha256": "33f4dbebb9fb76594bc7f3eb92bbf12542a82ece3a082f419ae577d326a81e0f",
+      "size": 34,
+      "updated_at": 1796792156,
+      "encrypted": false,
+      "client_id": "ws_690a2d536709ee131ec4ea09b6ce687b",
+      "rev": 1
+    },
+    "软件问题/【U8】U8V16.0 相关问题及 bug 记录.md": {
+      "local_rel": "软件问题/【U8】U8V16.0 相关问题及 bug 记录.md",
+      "remote_rel": "软件问题/【U8】U8V16.0 相关问题及 bug 记录.md",
+      "sha256": "089ed948947dbdcbef64069f416a86e66ae1b3b8dfabb5b4369d776b12972c83",
+      "size": 827,
+      "updated_at": 1796792156,
+      "encrypted": false,
+      "client_id": "ws_690a2d536709ee131ec4ea09b6ce687b",
+      "rev": 1
+    },
+    "软件问题/【U8】Win7安装U872提示MDAC_TYP未安装的解决办法.md": {
+      "local_rel": "软件问题/【U8】Win7安装U872提示MDAC_TYP未安装的解决办法.md",
+      "remote_rel": "软件问题/【U8】Win7安装U872提示MDAC_TYP未安装的解决办法.md",
+      "sha256": "9d38ac8a7dd5c57f6f9b577e83d1b9104eb14ba241715e1741a2d7f4a483eeb6",
+      "size": 744,
+      "updated_at": 1796792156,
+      "encrypted": false,
+      "client_id": "ws_690a2d536709ee131ec4ea09b6ce687b",
+      "rev": 1
+    },
+    "软件问题/【U8】余额表输出的时候没有按列表输出这个选项.md": {
+      "local_rel": "软件问题/【U8】余额表输出的时候没有按列表输出这个选项.md",
+      "remote_rel": "软件问题/【U8】余额表输出的时候没有按列表输出这个选项.md",
+      "sha256": "9846a5b687f07f596fd73d80d5debd808b38fd215f226dbc569afbf69b9b6586",
+      "size": 315,
+      "updated_at": 1796792156,
+      "encrypted": false,
+      "client_id": "ws_690a2d536709ee131ec4ea09b6ce687b",
+      "rev": 1
+    },
+    "软件问题/【U8】存货核算查询凭证条件界面看不到2021年.md": {
+      "local_rel": "软件问题/【U8】存货核算查询凭证条件界面看不到2021年.md",
+      "remote_rel": "软件问题/【U8】存货核算查询凭证条件界面看不到2021年.md",
+      "sha256": "d91a4543195d2fe17de58884a31bf809e66bd409d3c12ab3d2f715265c36dd7b",
+      "size": 502,
+      "updated_at": 1796792156,
+      "encrypted": false,
+      "client_id": "ws_690a2d536709ee131ec4ea09b6ce687b",
+      "rev": 1
+    },
+    "软件问题/【U8】安装客户端时提示已经安装过智能客户端.md": {
+      "local_rel": "软件问题/【U8】安装客户端时提示已经安装过智能客户端.md",
+      "remote_rel": "软件问题/【U8】安装客户端时提示已经安装过智能客户端.md",
+      "sha256": "ac3200a82f6bf810dfb18cdda55b4baf4a764de243329afd3ee8deb6de703bf6",
+      "size": 112,
+      "updated_at": 1796792157,
+      "encrypted": false,
+      "client_id": "ws_690a2d536709ee131ec4ea09b6ce687b",
+      "rev": 1
+    },
+    "软件问题/【U8】客户端登录提示：指定的参数已超出有效值范围.md": {
+      "local_rel": "软件问题/【U8】客户端登录提示：指定的参数已超出有效值范围.md",
+      "remote_rel": "软件问题/【U8】客户端登录提示：指定的参数已超出有效值范围.md",
+      "sha256": "662ee078daf145fbf3753060242d939240af3e2134d2295d8d49e7c3ce3889ea",
+      "size": 248,
+      "updated_at": 1796792157,
+      "encrypted": false,
+      "client_id": "ws_690a2d536709ee131ec4ea09b6ce687b",
+      "rev": 1
+    },
+    "软件问题/【U8】建部门档案不成功，显示部门顺序号更新失败，使用Null无效。.md": {
+      "local_rel": "软件问题/【U8】建部门档案不成功，显示部门顺序号更新失败，使用Null无效。.md",
+      "remote_rel": "软件问题/【U8】建部门档案不成功，显示部门顺序号更新失败，使用Null无效。.md",
+      "sha256": "c157168e9ca681c49584b8820144a3f4f4476f8ccf0549236052b96533f0d1e7",
+      "size": 103,
+      "updated_at": 1796792157,
+      "encrypted": false,
+      "client_id": "ws_690a2d536709ee131ec4ea09b6ce687b",
+      "rev": 1
+    },
+    "软件问题/【U8】打开用友U8客户端，提示UU登录失败.md": {
+      "local_rel": "软件问题/【U8】打开用友U8客户端，提示UU登录失败.md",
+      "remote_rel": "软件问题/【U8】打开用友U8客户端，提示UU登录失败.md",
+      "sha256": "fe0e2ee920f2bc6bb00b9802b746b69094e8923526574ff13bb31a07a791078b",
+      "size": 136,
+      "updated_at": 1796792157,
+      "encrypted": false,
+      "client_id": "ws_690a2d536709ee131ec4ea09b6ce687b",
+      "rev": 1
+    },
+    "软件问题/【U8】数据表导入语句.md": {
+      "local_rel": "软件问题/【U8】数据表导入语句.md",
+      "remote_rel": "软件问题/【U8】数据表导入语句.md",
+      "sha256": "7c814cf5a413a681fa644d77e438b1d085e75bb84abb5652dd6f7fed982b0e2b",
+      "size": 5726,
+      "updated_at": 1796792157,
+      "encrypted": false,
+      "client_id": "ws_690a2d536709ee131ec4ea09b6ce687b",
+      "rev": 1
+    },
+    "软件问题/【U8】火绒6.0默认开启SQL拦截导致U8客户端和ISD连接异常.md": {
+      "local_rel": "软件问题/【U8】火绒6.0默认开启SQL拦截导致U8客户端和ISD连接异常.md",
+      "remote_rel": "软件问题/【U8】火绒6.0默认开启SQL拦截导致U8客户端和ISD连接异常.md",
+      "sha256": "62a117d750f88a39aa310a4843803ed891d19303e38284bd26178ea610d6bfed",
+      "size": 656,
+      "updated_at": 1796792157,
+      "encrypted": false,
+      "client_id": "ws_690a2d536709ee131ec4ea09b6ce687b",
+      "rev": 1
+    },
+    "软件问题/【U8】登录提示：缺少根元素.md": {
+      "local_rel": "软件问题/【U8】登录提示：缺少根元素.md",
+      "remote_rel": "软件问题/【U8】登录提示：缺少根元素.md",
+      "sha256": "5ffac0b7dfed2c32f2846d46e603fbddf6cfc6dc1f67570462dd8e10a1696707",
+      "size": 376,
+      "updated_at": 1796792157,
+      "encrypted": false,
+      "client_id": "ws_690a2d536709ee131ec4ea09b6ce687b",
+      "rev": 1
+    },
+    "软件问题/【U8】自动备份计划不能执行解决方案.md": {
+      "local_rel": "软件问题/【U8】自动备份计划不能执行解决方案.md",
+      "remote_rel": "软件问题/【U8】自动备份计划不能执行解决方案.md",
+      "sha256": "6c15169a18ad6925778469ec25b0f6ad5649fe94b68c1849b5c6e4428e6d5ae4",
+      "size": 966,
+      "updated_at": 1796792157,
+      "encrypted": false,
+      "client_id": "ws_690a2d536709ee131ec4ea09b6ce687b",
+      "rev": 1
+    },
+    "软件问题/【U8】远程接入客户端安装提示系统检测到已经安装了旧版本客户端软件.md": {
+      "local_rel": "软件问题/【U8】远程接入客户端安装提示系统检测到已经安装了旧版本客户端软件.md",
+      "remote_rel": "软件问题/【U8】远程接入客户端安装提示系统检测到已经安装了旧版本客户端软件.md",
+      "sha256": "26bb879673aed3a445cdcc7ccbe0d8ea8e7724f05310973ada5d6777260bff38",
+      "size": 81,
+      "updated_at": 1796792157,
+      "encrypted": false,
+      "client_id": "ws_690a2d536709ee131ec4ea09b6ce687b",
+      "rev": 1
+    },
+    "软件问题/【数据转换】U8.11(8.12) access版本如何升级到T3.md": {
+      "local_rel": "软件问题/【数据转换】U8.11(8.12) access版本如何升级到T3.md",
+      "remote_rel": "软件问题/【数据转换】U8.11(8.12) access版本如何升级到T3.md",
+      "sha256": "fa9dea1a5c3dd3f23b930c7d7e043ac62eca66d29743e9945e876490b561ac5e",
+      "size": 1381,
+      "updated_at": 1796792157,
+      "encrypted": false,
+      "client_id": "ws_690a2d536709ee131ec4ea09b6ce687b",
+      "rev": 1
+    },
+    "软件问题/【数据转换】金蝶升级T+问题相关问题.md": {
+      "local_rel": "软件问题/【数据转换】金蝶升级T+问题相关问题.md",
+      "remote_rel": "软件问题/【数据转换】金蝶升级T+问题相关问题.md",
+      "sha256": "15b03176a1b3a82c69f60dbc6e7b499ffcd89b819bc1e6cb8ea367452c427c81",
+      "size": 510,
+      "updated_at": 1796792157,
+      "encrypted": false,
+      "client_id": "ws_690a2d536709ee131ec4ea09b6ce687b",
+      "rev": 1
+    },
+    "软件问题/【飞跃】自动备份提示：账套备份信息列表更新失败.md": {
+      "local_rel": "软件问题/【飞跃】自动备份提示：账套备份信息列表更新失败.md",
+      "remote_rel": "软件问题/【飞跃】自动备份提示：账套备份信息列表更新失败.md",
+      "sha256": "e20ed7df1d8999da5a43531514e3a65bb57ec5d57b8d0bb11dd84e1dfb48e96f",
+      "size": 127,
+      "updated_at": 1796792157,
+      "encrypted": false,
+      "client_id": "ws_690a2d536709ee131ec4ea09b6ce687b",
+      "rev": 1
+    }
+  },
+  "dirs": [
+    "其他问题",
+    "数据库问题",
+    "软件问题"
+  ],
+  "writer_client_id": "ws_690a2d536709ee131ec4ea09b6ce687b"
+}
