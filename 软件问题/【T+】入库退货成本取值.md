@@ -1,6 +1,6 @@
 若账套<font style="color:#DF2A3F;">有启用购销模块</font>，采购退货的成本<font style="color:#DF2A3F;">优先根据进价带出策略带出</font>，若<font style="color:#DF2A3F;">只有库存核算</font>存货计价方式不同，存货做入库单据退货业务成本根据选项里的<font style="color:#DF2A3F;">入库成本规则带出</font>。
 
-![](https://s2.loli.net/2024/11/26/s96TtIHRXQlaSMn.png)
+![](https://cdn.jsdelivr.net/gh/donetzw/MDNotePic@main/images/image-20261209-165957-uu8k3s.webp)
 
 #### 一、全月平均：
 入库退货成本根据【选项设置】-【核算】-【入库成本】选项带出。
