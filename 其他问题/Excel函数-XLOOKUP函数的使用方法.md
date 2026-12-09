@@ -20,7 +20,7 @@ XLOOKUP(要查找的值,查找范围,返回范围,未找到匹配项时的返回
 
 源数据表如下：
 
-![](https://s2.loli.net/2024/07/22/Wk1hX7ced2rYnvs.png)
+![](https://cdn.jsdelivr.net/gh/donetzw/MDNotePic@main/images/image-20261209-165659-5sydgr.png)
 
 #### 2.1 XLOOKUP函数的初级用法：
 
@@ -28,7 +28,7 @@ XLOOKUP(要查找的值,查找范围,返回范围,未找到匹配项时的返回
 
 =XLOOKUP(D2, A2:A4, B2:B4)
 
-![](https://s2.loli.net/2024/07/22/QbHdkUMlh3FeAtL.png)
+![](https://cdn.jsdelivr.net/gh/donetzw/MDNotePic@main/images/image-20261209-165708-zeusso.png)
 
 这个函数将会在A2:A4范围内查找D1单元格中的值，并返回与之对应的B2:B4范围内的值。
 
@@ -42,7 +42,7 @@ XLOOKUP函数还支持一些高级的用法，如模糊匹配、多条件查找�
 
 =XLOOKUP("张*",A2:A4,B2:B4,,2)
 
-![](https://s2.loli.net/2024/07/22/ULPFkbjrvclN54M.png)
+![](https://cdn.jsdelivr.net/gh/donetzw/MDNotePic@main/images/image-20261209-165718-t5si7u.png)
 
 在匹配模式中：
 
